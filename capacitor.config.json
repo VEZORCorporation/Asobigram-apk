@@ -1,0 +1,9 @@
+{
+  "appId": "com.vezor.asobigram",
+  "appName": "Asobigram",
+  "webDir": "www",
+  "server": {
+    "url": "https://vezorcorporation.github.io/Asobigram/",
+    "cleartext": false
+  }
+}
